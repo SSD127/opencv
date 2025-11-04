@@ -35,10 +35,10 @@ Bu proje, bilgisayar kamerasından gerçek zamanlı el tespiti yaparak parmak sa
 
 ```bash
 # Projeyi klonlayın
-git clone <repository-url>
+git clone https://github.com/SSD127/opencv-el-tanima.git
 
 # OpenCvConsole klasörüne gidin
-cd opencv/OpenCvConsole
+cd opencv-el-tanima/OpenCvConsole
 
 # Paketleri yükleyin
 dotnet restore
