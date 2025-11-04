@@ -36,8 +36,8 @@ Bu proje, **OpenCvSharp** kullanarak C# dilinde **gerçek zamanlı el tanıma ve
 
 1. Projeyi klonlayın:
 ```bash
-git clone https://github.com/SSD127/opencv-el-tanima.git
-cd opencv-el-tanima/OpenCvConsole
+git clone https://github.com/SSD127/opencv.git
+cd opencv/OpenCvConsole
 ```
 
 2. Paketleri geri yükleyin:
